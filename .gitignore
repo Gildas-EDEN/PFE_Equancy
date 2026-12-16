@@ -1,0 +1,17 @@
+# Data files
+*.csv
+*.xlsx
+*.xls
+*.xlsm
+*.xlsb
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+*secret*
+*credential*
+*.pem
+*.key
